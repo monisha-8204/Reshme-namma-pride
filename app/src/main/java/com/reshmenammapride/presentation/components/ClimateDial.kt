@@ -16,10 +16,9 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.reshmenammapride.ui.theme.ErrorRed
-import com.reshmenammapride.ui.theme.SafeGreen
-import com.reshmenammapride.ui.theme.WarningOrange
-
+import com.example.reshme_namma_pride.ui.theme.ErrorRed
+import com.example.reshme_namma_pride.ui.theme.AppGreenPrimary
+import com.example.reshme_namma_pride.ui.theme.WarningOrange
 @Composable
 fun ClimateDial(
     value: Float,
@@ -42,7 +41,7 @@ fun ClimateDial(
     val color = when {
         percentage < 0.2f || percentage > 0.8f -> ErrorRed
         percentage < 0.4f || percentage > 0.6f -> WarningOrange
-        else -> SafeGreen
+        else -> AppGreenPrimary
     }
 
     Box(

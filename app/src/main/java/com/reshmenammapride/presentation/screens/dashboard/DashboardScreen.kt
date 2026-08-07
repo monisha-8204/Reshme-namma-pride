@@ -71,9 +71,9 @@ fun DashboardScreen(
                     }
                 }
             }
-            
+
             Spacer(modifier = Modifier.weight(1f))
-            
+
             Button(
                 onClick = onAIAsk,
                 modifier = Modifier.fillMaxWidth(),
@@ -91,8 +91,11 @@ fun BatchCard(batch: SilkwormBatch, onClick: () -> Unit) {
         modifier = Modifier
             .fillMaxWidth()
             .clickable(onClick = onClick),
-        elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
-    ) {
+        elevation = CardDefaults.cardElevation(defaultElevation = 6.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = Color(0xFF1B1F1B)
+        )
+    ){
         Column(modifier = Modifier.padding(16.dp)) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -102,7 +105,8 @@ fun BatchCard(batch: SilkwormBatch, onClick: () -> Unit) {
                 Text(
                     text = batch.batchName,
                     style = MaterialTheme.typography.titleMedium,
-                    fontWeight = FontWeight.Bold
+                    fontWeight = FontWeight.Bold,
+                    color = Color(0xFFB7FF65)
                 )
                 Text(
                     text = "Instar ${batch.currentInstar}",
@@ -111,8 +115,16 @@ fun BatchCard(batch: SilkwormBatch, onClick: () -> Unit) {
                 )
             }
             Spacer(modifier = Modifier.height(8.dp))
-            Text(text = "Breed: ${batch.breedType}", style = MaterialTheme.typography.bodyMedium)
-            Text(text = "Age: ${batch.ageInDays} days", style = MaterialTheme.typography.bodyMedium)
+            Text(
+                text = "Breed: ${batch.breedType}",
+                style = MaterialTheme.typography.bodyMedium,
+                color = Color.White
+            )
+            Text(
+                text = "Age: ${batch.ageInDays} days",
+                style = MaterialTheme.typography.bodyMedium,
+                color = Color.White
+            )
         }
     }
 }

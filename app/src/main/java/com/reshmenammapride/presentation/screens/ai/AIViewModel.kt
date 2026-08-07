@@ -19,8 +19,8 @@ class AIViewModel @Inject constructor() : ViewModel() {
 
     // In a real app, get this from a secure place or BuildConfig
     private val generativeModel = GenerativeModel(
-        modelName = "gemini-1.5-flash",
-        apiKey = "YOUR_GEMINI_API_KEY" 
+        modelName = "models/gemini-1.5-flash",
+        apiKey = "AIzaSyAi2m69A_JfYFNYBeMwzoZ0Oa1zg-wU48k"
     )
 
     fun askQuestion(prompt: String) {

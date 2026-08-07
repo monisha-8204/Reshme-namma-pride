@@ -7,7 +7,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import com.reshmenammapride.presentation.navigation.ReshmeNavigation
-import com.reshmenammapride.ui.theme.ReshmeTheme
+import com.example.reshme_namma_pride.ui.theme.ReshmeTheme
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
